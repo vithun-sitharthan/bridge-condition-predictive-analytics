@@ -12,6 +12,13 @@ Ontario's Ministry of Transportation inspects and tracks the structural conditio
 - `data/bridge_condition_open_data_2020_raw.csv` — original source data as pulled from the Ontario Data Catalogue.
 - `data/bridge_condition_cleaned.csv` — cleaned dataset after resolving inconsistent inspection intervals and missing-year records (see notebook for full cleaning logic).
 
+
+## Tech Stack
+
+- **Python** — pandas (data cleaning/pipeline), scikit-learn (regression modeling)
+- **Power BI** — dashboard, geographic visualization, What-If forecasting slider
+- **SQL** — data querying and relational structuring
+
 ## Approach
 
 1. **Data cleaning (Python / pandas)**
@@ -30,12 +37,6 @@ Ontario's Ministry of Transportation inspects and tracks the structural conditio
    - A geographic map with condition-based color coding
    - Regional filtering
    - A custom **What-If Parameter** that projects future average condition using each structure's *own* calculated trend, rather than a single fixed assumption
-
-## Tech Stack
-
-- **Python** — pandas (data cleaning/pipeline), scikit-learn (regression modeling)
-- **Power BI** — dashboard, geographic visualization, What-If forecasting slider
-- **SQL** — data querying and relational structuring
 
 ## Repository Structure
 
